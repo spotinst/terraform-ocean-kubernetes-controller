@@ -1,7 +1,12 @@
 <a name="unreleased"></a>
 ## [Unreleased]
 
-- chore: bump chart version to '0.1.79'
+
+
+<a name="v0.0.33"></a>
+## [v0.0.33] (December 8, 2026)
+
+- chore: bump chart version to '0.1.79' ([#100](https://github.com/spotinst/terraform-ocean-kubernetes-controller/issues/100))
 - chore: Update changelog for refs/heads/main ([#94](https://github.com/spotinst/terraform-ocean-kubernetes-controller/issues/94))
 
 
