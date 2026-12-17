@@ -3,6 +3,13 @@
 
 
 
+<a name="v0.0.34"></a>
+## [v0.0.34] (December 17, 2026)
+
+- chore: bump chart version to '0.1.80' ([#103](https://github.com/spotinst/terraform-ocean-kubernetes-controller/issues/103))
+- chore: Update changelog for refs/heads/main ([#101](https://github.com/spotinst/terraform-ocean-kubernetes-controller/issues/101))
+
+
 <a name="v0.0.33"></a>
 ## [v0.0.33] (December 8, 2026)
 
